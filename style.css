@@ -1,0 +1,131 @@
+@font-face {
+    font-family: Shery;
+    src: url(NeueMachina-Regular_DQCmjH1st.ttf)
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+
+.head{
+    color: white;
+    text-align: center;
+    font-size: 300%;
+    font-family: italic;
+    padding: 70px;
+    padding-bottom: 5px;
+    background-color: rgb(0, 14, 84);
+}
+.hed{
+    color: white;
+    text-align: center;
+    font-size: 100%;
+    margin-top: 0%;
+    background-color: rgb(0, 14, 84);
+    padding-bottom: 70px;
+}
+
+.footer{
+    color: white;
+    text-align: center;
+    font-size: 100%;
+    padding: 20px;
+    background-color: rgb(0, 14, 84);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+#down{
+    font-family: Shery;
+}
+
+.about{
+    margin: 50px;
+    padding: 20px;
+    background-color: rgb(222, 143, 143);
+    text-align: center;
+}
+ #about{
+    font-size: 200%;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: 70;
+
+}
+    #p1{
+        font-size: 120%;
+        color: rgb(26, 26, 26);
+        line-height: 1.6;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+.education{
+    margin: 50px;
+    padding: 20px;
+    background-color: rgb(144, 225, 231);
+    text-align: center;
+}
+
+.skills{
+    margin: 50px;
+    padding: 20px;
+    background-color: rgb(241, 252, 140);
+    text-align: center;
+}
+
+.contact{
+    margin: 50px;
+    padding: 20px;
+    background-color: rgb(180, 231, 144);
+    text-align: center;
+}
+
+#education, #skills, #contact{
+    font-size: 200%;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: 70;
+}
+
+    #edu1, #sk1, #c1{
+        font-size: 120%;
+        color: rgb(26, 26, 26);
+        line-height: 1.6;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+
+     
+.Btech, .High{
+    font-weight: bold;
+    background-color: white;
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.Html, .Css, .Javasc, .Python{
+    font-weight: bold;
+    background-color: white;
+    width: 20%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.Email, .Phone, .LinkedIn, .GitHub{
+    font-weight: bold;
+    background-color: white;
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
